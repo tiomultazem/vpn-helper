@@ -1,0 +1,39 @@
+{
+  "1.26.0522": [
+    "Menambahkan config versi aplikasi.",
+    "Menyiapkan updater otomatis dari GitHub."
+  ],
+  "1.26.0627.lt": [
+    "modul terpisah"
+  ],
+  "1.26.0629.lt": [
+    "memperbaiki kegagalan redirect ke link callback"
+  ],
+  "1.26.0708.lt": [
+    "systray fix"
+  ],
+  "1.26.0903.pc": [
+    "perbaikan automate yang gagal jalan secara otomatis"
+  ],
+  "1.26.0905.lt": [
+    "perbaikan automasi yang kadang gagal berjalan",
+    "perbaikan file enkripsi"
+  ],
+  "1.26.0914.lt": [
+    "Menambahkan uji coba akomodasi pengguna ber-OTP"
+  ],
+  "1.26.0914.lt2": [
+    "Implementasi bypass aplikasi. Aplikasi yang koneksinya terputus/timeout gara-gara dialihkan ke VPN Helper bisa dimasukkan ke daftar bypass ini."
+  ],
+  "1.26.0924.pc": [
+    "Menambahkan fungsi eksperimental untuk VPN GlobalProtect. Fitur ini belum bisa dipakai maksimal mengingat transisi VPN yang masih berjalan di pusat."
+  ],
+  "1.26.1001.pc": [
+    "Penambahan mode koneksi GlobalProtect, mengakomodir migrasi sistem BPS",
+    "Penambahan fitur bypass tunnel untuk web/aplikasi yang diblokir VPN BPS"
+  ],
+  "1.26.1119.pc": [
+    "Migrasi python ke C#",
+    "Pengguna tidak perlu lagi menginstal python sebagai runtime aplikasi"
+  ]
+}

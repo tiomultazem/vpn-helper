@@ -1,0 +1,66 @@
+<Window x:Class="VpnHelper.Views.GpSamlWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        Title="Login SSO GlobalProtect - VPN Helper"
+        Height="720" Width="640"
+        MinHeight="520" MinWidth="520"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource BgBrush}">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="52"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="{StaticResource SurfaceBrush}" BorderBrush="{StaticResource BorderBrush}" BorderThickness="0,0,0,1" Padding="14,0">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock x:Name="StatusTextBlock"
+                           Grid.Column="0"
+                           Text="Menyiapkan jendela autentikasi SSO GlobalProtect..."
+                           FontSize="12"
+                           Foreground="{StaticResource TextSecondaryBrush}"
+                           VerticalAlignment="Center"
+                           TextTrimming="CharacterEllipsis"
+                           Margin="0,0,12,0"/>
+
+                <CheckBox x:Name="HoldForPasswordSaveCheckBox"
+                          Grid.Column="1"
+                          Content="Tahan untuk simpan sandi"
+                          FontSize="11"
+                          Foreground="{StaticResource TextSecondaryBrush}"
+                          VerticalAlignment="Center"
+                          Cursor="Hand"
+                          Margin="0,0,12,0"/>
+
+                <Button x:Name="ContinueButton"
+                        Grid.Column="2"
+                        Content="Lanjutkan VPN"
+                        Style="{StaticResource ModernButton}"
+                        Background="{StaticResource SuccessGreenBrush}"
+                        Padding="12,5"
+                        FontSize="12"
+                        Visibility="Collapsed"
+                        Margin="0,0,8,0"
+                        Click="ContinueButton_Click"/>
+
+                <Button Grid.Column="3"
+                        Content="Batal"
+                        Style="{StaticResource OutlineButton}"
+                        Padding="12,5"
+                        FontSize="12"
+                        IsCancel="True"/>
+            </Grid>
+        </Border>
+
+        <wv2:WebView2 Grid.Row="1" x:Name="SsoWebView"/>
+    </Grid>
+</Window>
